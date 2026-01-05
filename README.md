@@ -1,4 +1,4 @@
-# 👋 공다현 | Unity / XR / Digital Twin Developer
+#  공다현 | Unity / XR / Digital Twin Developer
 
 Unity 기반 PC 클라이언트와 XR 콘텐츠를 중심으로  
 **산업·공공 분야 디지털 트윈, 관제 시스템, 교육 시뮬레이션**을 개발해온 개발자입니다.
@@ -8,19 +8,19 @@ Unity 기반 PC 클라이언트와 XR 콘텐츠를 중심으로
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
-### 🎮 Engine / Language
+###  Engine / Language
 - Unity
 - C#
 - Babylon.js (Basic)
 - TypeScript (Basic)
 
-### 🌐 Network / Data
+###  Network / Data
 - REST API 연동
 - Socket 통신 (실시간 데이터)
 
-### 🧩 Domain
+###  Domain
 - Digital Twin
 - XR (VR / AR)
 - Simulation / Control System
@@ -28,7 +28,7 @@ Unity 기반 PC 클라이언트와 XR 콘텐츠를 중심으로
 
 ---
 
-## 💼 Experience Summary
+##  Experience Summary
 
 ### 자사 Product PC 클라이언트 및 SI 개발
 - Unity 기반 **PC 클라이언트 애플리케이션 개발**
@@ -72,7 +72,7 @@ Unity 기반 PC 클라이언트와 XR 콘텐츠를 중심으로
 
 ---
 
-## 🎯 Interests
+##  Interests
 - Web 기반 Digital Twin (Web + Unity 연계)
 - Three.js / Babylon.js
 - Frontend + 3D 통합 아키텍처
@@ -80,6 +80,6 @@ Unity 기반 PC 클라이언트와 XR 콘텐츠를 중심으로
 
 ---
 
-## 📫 Contact
-- GitHub: https://github.com/USER
-- Email: your-email@example.com
+##  Contact
+- GitHub: https://github.com/omosoi4082/Portfolio
+- Email: kong4082@naver.com
